@@ -1,0 +1,434 @@
+/*
+  Reset CSS Moderno - 2025
+  Baseado em: Normalize.css, CSS Remedy, e melhores práticas atuais
+  Compatível com navegadores modernos
+*/
+
+/* ===== RESET BÁSICO ===== */
+
+/* Remove margens e paddings padrão */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== CONFIGURAÇÕES GLOBAIS ===== */
+
+/* Configuração da raiz do documento */
+:root {
+  /* Previne zoom horizontal em dispositivos móveis */
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  
+  /* Melhora a renderização de fontes */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* Configurações de scroll suave */
+  scroll-behavior: smooth;
+}
+
+/* HTML e Body */
+html {
+  /* Altura mínima de 100% da viewport */
+  min-height: 100vh;
+  
+  /* Configuração de linha de base */
+  line-height: 1.5;
+  
+  /* Previne ajuste automático de fonte em iOS */
+  -webkit-text-size-adjust: 100%;
+  
+  /* Melhora a renderização de texto */
+  text-rendering: optimizeSpeed;
+}
+
+body {
+  /* Altura mínima de 100% da viewport */
+  min-height: 100vh;
+  
+  /* Remove margens padrão */
+  margin: 0;
+  
+  /* Fonte padrão do sistema */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+               Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  
+  /* Configurações de texto */
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+  
+  /* Melhora a renderização de texto */
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== ELEMENTOS DE TEXTO ===== */
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.2;
+  color: inherit;
+}
+
+/* Parágrafos */
+p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+  background-color: transparent;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+/* Texto em negrito e itálico */
+b, strong {
+  font-weight: 700;
+}
+
+em, i {
+  font-style: italic;
+}
+
+/* Código */
+code, kbd, samp, pre {
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', 
+               Consolas, 'Courier New', monospace;
+  font-size: 0.9em;
+}
+
+pre {
+  overflow: auto;
+  white-space: pre;
+}
+
+/* ===== LISTAS ===== */
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  margin: 0;
+}
+
+/* ===== ELEMENTOS DE FORMULÁRIO ===== */
+
+/* Reset geral para inputs */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+  outline: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Inputs específicos */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+textarea,
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border-radius: 0;
+}
+
+/* Botões */
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  outline: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Textarea */
+textarea {
+  resize: vertical;
+  overflow: auto;
+}
+
+/* Fieldset e Legend */
+fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+  display: table;
+}
+
+/* ===== ELEMENTOS DE MÍDIA ===== */
+
+/* Imagens e mídia responsiva */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* SVG */
+svg {
+  fill: currentColor;
+}
+
+/* ===== TABELAS ===== */
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+}
+
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0;
+}
+
+th {
+  font-weight: 600;
+}
+
+/* ===== ELEMENTOS ESTRUTURAIS ===== */
+
+/* Elementos de bloco */
+div, section, article, aside, header, footer, nav, main {
+  display: block;
+}
+
+/* HR */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 0;
+}
+
+/* Blockquote */
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== ELEMENTOS INTERATIVOS ===== */
+
+/* Remove outline padrão mas mantém acessibilidade */
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid #0066cc;
+  outline-offset: 2px;
+}
+
+/* Summary (details) */
+summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ===== UTILITÁRIOS MODERNOS ===== */
+
+/* Classe para esconder elementos visualmente mas manter acessibilidade */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Previne quebra de texto */
+.no-wrap {
+  white-space: nowrap;
+}
+
+/* Trunca texto com ellipsis */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ===== MELHORIAS DE PERFORMANCE ===== */
+
+/* Otimização para animações */
+*,
+*::before,
+*::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Respeita preferências de movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ===== DARK MODE SUPPORT ===== */
+
+/* Suporte básico para modo escuro */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+  
+  body {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+  }
+  
+  hr {
+    background-color: #404040;
+  }
+}
+
+/* ===== PRINT STYLES ===== */
+
+/* Estilos para impressão */
+@media print {
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  
+  a,
+  a:visited {
+    text-decoration: underline;
+  }
+  
+  img {
+    page-break-inside: avoid;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+  }
+}
+
+/* ===== CORREÇÕES ESPECÍFICAS ===== */
+
+/* Fix para iOS Safari */
+input[type="search"] {
+  -webkit-appearance: textfield;
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+/* Fix para Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Fix para Edge/IE */
+input:-ms-input-placeholder {
+  color: #999;
+}
+
+input::-ms-input-placeholder {
+  color: #999;
+}
+
+/* ===== ACESSIBILIDADE ===== */
+
+/* Melhora contraste para elementos focados */
+:focus-visible {
+  outline: 2px solid #0066cc;
+  outline-offset: 2px;
+}
+
+/* Esconde elementos decorativos de leitores de tela */
+[aria-hidden="true"] {
+  display: none !important;
+}
+
+/* Garante que elementos interativos tenham tamanho mínimo */
+button,
+input,
+select,
+textarea {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+@media (pointer: fine) {
+  button,
+  input,
+  select,
+  textarea {
+    min-height: auto;
+    min-width: auto;
+  }
+}

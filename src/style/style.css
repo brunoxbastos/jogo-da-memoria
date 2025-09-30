@@ -1,0 +1,82 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: bisque;
+}
+
+.container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5vh;
+    background: linear-gradient(#696FC7, #F2AEBB);
+    padding: 5vh;
+}
+
+h2 {
+    font-size: 3em;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.reset{
+    padding: 1.5vh 3vh;
+    background: #696FC7;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    border-radius: 15px;
+}
+
+.reset:focus{
+    color: #696FC7;
+    background: none;
+}
+
+.game{
+    border: 5px solid red;
+    width: 50vh;
+    height: 50vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5vh;
+    transform-style: preserve-3d;
+    perspective: 500px;
+}
+
+.item{
+    position: relative;
+    width: 10vh;
+    height: 10vh;
+    background: #696FC7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4em;
+    transform: rotateY('180deg');
+    transition: 0.25s;
+}
+
+.item::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #F2AEBB;
+    transition: 0.25s;
+    transform: rotateY('0deg');
+    backface-visibility: hidden;
+}
+
+.item.boxOpen{
+    transform: rotateY('0deg');
+}
+
+.boxOpen::after
+.boxOpenMatch::after{
+    transform: rotateY('180deg');
+}
